@@ -1,0 +1,87 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ["./apps/desktop/renderer/**/*.{html,ts,tsx}"],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        arthiq: {
+          mint: "#a7f3d0",
+          sage: "#86efac",
+          teal: "#5eead4",
+          coral: "#fda4af",
+          lavender: "#e9d5ff",
+          sky: "#bae6fd",
+          surface: "#f8fafc",
+          "surface-dark": "#1e293b",
+          "card-dark": "#334155",
+          // Arthiq Dark Theme (official)
+          "bg": "#0E1117",
+          "bg-alt": "#0E1117",
+          "surface-d": "#151A23",
+          "surface-elevated": "#1B2230",
+          "accent": "#7C6FF0",
+          "accent-hover": "#9B8CFF",
+          "accent-muted": "#2F2A5A",
+          "text": "#E5E7EB",
+          "text-muted": "#9CA3AF",
+          "text-disabled": "#6B7280",
+          "text-inverse": "#0E1117",
+          "border": "#263041",
+          "border-subtle": "#1F2937",
+          "hover": "#1F2937",
+          "active": "#2A2F4A",
+          "focus": "#2F2A5A",
+          "error": "#E07D7D",
+          "error-muted": "#2D2222",
+          "warning": "#E5B567",
+          "warning-muted": "#2D2920",
+          "success": "#6BBF9B",
+          "success-muted": "#1F2D27",
+          // Chart data (dark only)
+          "chart-primary": "#9B8CFF",
+          "chart-secondary": "#5ED4B3",
+          "chart-tertiary": "#F7B955",
+          "chart-quaternary": "#F0ABFC",
+          "chart-muted": "#475569",
+        },
+      },
+      fontFamily: {
+        sans: ["Inter", "system-ui", "sans-serif"],
+      },
+      fontSize: {
+        "heading-1": ["32px", { lineHeight: "1.2" }],
+        "heading-2": ["20px", { lineHeight: "1.3" }],
+        body: ["15px", { lineHeight: "1.5" }],
+        meta: ["12px", { lineHeight: "1.4" }],
+      },
+      fontWeight: {
+        normal: "400",
+        medium: "500",
+        semibold: "600",
+      },
+      borderRadius: {
+        "2xl": "1rem",
+        "3xl": "1.5rem",
+      },
+      boxShadow: {
+        e0: "none",
+        e1: "0 2px 20px -4px rgb(0 0 0 / 0.06), 0 8px 24px -8px rgb(0 0 0 / 0.04)",
+        e2: "0 4px 24px -4px rgb(0 0 0 / 0.08), 0 12px 32px -8px rgb(0 0 0 / 0.06)",
+        soft: "0 2px 15px -3px rgb(0 0 0 / 0.07), 0 10px 20px -2px rgb(0 0 0 / 0.04)",
+        "soft-lg": "0 10px 40px -10px rgb(0 0 0 / 0.1)",
+        "dark-elevated": "0 2px 12px rgba(0, 0, 0, 0.08), 0 4px 20px rgba(0, 0, 0, 0.12)",
+        "dark-glow": "0 0 16px -2px rgba(124, 111, 240, 0.2)",
+      },
+      transitionDuration: {
+        fast: "120ms",
+        normal: "180ms",
+        slow: "240ms",
+      },
+      transitionTimingFunction: {
+        motion: "cubic-bezier(0.4, 0, 0.2, 1)",
+      },
+    },
+  },
+  plugins: [],
+};

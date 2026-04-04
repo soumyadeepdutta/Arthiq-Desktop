@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "outDir": "dist",
+    "rootDir": ".",
+    "noEmit": false
+  },
+  "include": ["index.ts", "email/**/*.ts", "auth/**/*.ts", "transaction/**/*.ts", "classifier/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}

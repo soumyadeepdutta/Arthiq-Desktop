@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply antialiased;
+  }
+  html,
+  body {
+    @apply transition-colors duration-normal ease-motion;
+  }
+  body {
+    @apply font-sans bg-slate-50 text-slate-800 dark:bg-arthiq-bg dark:text-arthiq-text;
+  }
+  :root {
+    --chart-skeleton: #e5e7eb;
+    --chart-skeleton-sec: #d1d5db;
+  }
+  .dark {
+    --chart-skeleton: #263041;
+    --chart-skeleton-sec: #1F2937;
+  }
+
+  /* Email viewer modal – ensure dark background when .dark is on html */
+  .dark .email-viewer-backdrop {
+    background-color: rgba(0, 0, 0, 0.7) !important;
+  }
+  .dark .email-viewer-panel,
+  .dark .email-viewer-panel .email-viewer-header,
+  .dark .email-viewer-panel .email-viewer-body,
+  .dark .email-viewer-panel .email-viewer-footer {
+    background-color: #151a23 !important;
+    border-color: #263041 !important;
+  }
+  .dark .email-viewer-panel .email-viewer-body .email-body-box,
+  .dark .email-viewer-panel .email-viewer-body .email-html-box {
+    background-color: #1b2230 !important;
+    border-color: #263041 !important;
+    color: #e5e7eb !important;
+  }
+  .dark .email-viewer-panel .email-viewer-close-btn {
+    background-color: transparent !important;
+    color: #9ca3af !important;
+  }
+  .dark .email-viewer-panel .email-viewer-close-btn:hover {
+    background-color: #1f2937 !important;
+  }
+  .dark .email-viewer-panel .email-viewer-footer .email-viewer-close-btn-primary {
+    background-color: #151a23 !important;
+    border-color: #263041 !important;
+    color: #e5e7eb !important;
+  }
+  .dark .email-viewer-panel .email-viewer-footer .email-viewer-close-btn-primary:hover {
+    background-color: #1f2937 !important;
+  }
+  .dark .email-viewer-panel .email-viewer-header h3,
+  .dark .email-viewer-panel .email-viewer-body .text-body {
+    color: #e5e7eb !important;
+  }
+  .dark .email-viewer-panel .email-viewer-body .text-meta {
+    color: #9ca3af !important;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html,
+    body,
+    * {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer utilities {
+  .transition-motion {
+    transition-property: background-color, box-shadow, transform;
+    transition-duration: 180ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .chart-skeleton-pulse {
+    animation: chart-skeleton-pulse 1.2s ease-in-out 2 forwards;
+  }
+}
+
+@keyframes chart-skeleton-pulse {
+  0%,
+  100% {
+    opacity: 0.85;
+  }
+  50% {
+    opacity: 1;
+  }
+}

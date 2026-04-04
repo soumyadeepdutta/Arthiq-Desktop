@@ -1,0 +1,5 @@
+{
+  "name": "@arthiq/desktop",
+  "private": true,
+  "main": "dist/main/main.js"
+}

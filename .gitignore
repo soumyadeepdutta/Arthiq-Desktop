@@ -1,0 +1,235 @@
+# -----------------------------------------------------------------------------
+# Arthiq – Desktop App (Electron / Node.js / TypeScript)
+# Cross-platform: Windows, macOS, Linux | Fintech, privacy-first
+# -----------------------------------------------------------------------------
+
+# -----------------------------------------------------------------------------
+# Core – Dependencies & build
+# -----------------------------------------------------------------------------
+node_modules/
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/install-state.gz
+.yarn/unplugged
+package-lock.json.bak
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build & dist
+dist/
+build/
+out/
+*.tsbuildinfo
+**/*.js.map
+**/*.d.ts.map
+# Compiled JS from TypeScript (only under build dirs; dist/ above covers most)
+build/**/*.js
+dist/**/*.js
+packages/*/dist/**/*.js
+apps/*/dist/**/*.js
+
+# -----------------------------------------------------------------------------
+# Desktop app – Electron / Tauri / installers
+# -----------------------------------------------------------------------------
+# Electron
+apps/desktop/dist/
+apps/desktop/renderer-dist/
+release/
+*.asar
+
+# Tauri
+src-tauri/target/
+src-tauri/Cargo.lock
+
+# Installers & binaries
+*.exe
+*.dmg
+*.AppImage
+*.msi
+*.deb
+*.rpm
+*.snap
+*.blockmap
+
+# Native / bundled
+*.node
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# Icons / tray generated
+**/tray-*.png
+**/icon-*-generated.*
+**/icons/generated/
+
+# Crash & diagnostics
+Crashpad/
+*.crash
+*.dmp
+crash-reports/
+
+# -----------------------------------------------------------------------------
+# Environment & secrets
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+credentials*
+*credentials*
+secrets/
+*.secret
+config.local.*
+*.local.json
+*.local.yaml
+*.local.yml
+
+# Database dumps & copies
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.duckdb
+!**/fixtures/**/*.sql
+dump/
+dumps/
+backups/*.db
+backups/*.sql
+
+# Tokens / API
+*.token
+*token*.json
+token-store/
+
+# -----------------------------------------------------------------------------
+# OS-specific
+# -----------------------------------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# -----------------------------------------------------------------------------
+# IDE / editor
+# -----------------------------------------------------------------------------
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+!.vscode/launch.json.example
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Cursor
+.cursor/
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+Session.vim
+
+# Emacs
+*~
+\#*\#
+.#*
+auto-save-list
+*.elc
+
+# -----------------------------------------------------------------------------
+# Testing & tooling
+# -----------------------------------------------------------------------------
+# Coverage
+coverage/
+*.lcov
+.nyc_output/
+coverage-*.json
+
+# Test output
+test-results/
+playwright-report/
+playwright/.cache/
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+.e2e/
+*.spec.js.snap
+*.test.js.snap
+
+# Misc tooling
+.cache/
+.parcel-cache/
+.turbo/
+.vercel
+.output/
+.nuxt/
+.next/
+.npm/
+.eslintcache
+.stylelintcache
+*.log
+tmp/
+temp/
+temp_*/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# -----------------------------------------------------------------------------
+# Assets – generated only (do NOT ignore source SVGs / source art)
+# -----------------------------------------------------------------------------
+# Generated icons / resized
+**/icons/*.ico
+**/icons/*.icns
+**/icons/*.png
+!**/icons/*.svg
+**/generated/
+**/resized/
+**/exported/
+*.generated.png
+*.generated.ico
+
+# Exported binaries (build artifacts)
+**/release/
+**/dist/**/*.exe
+**/dist/**/*.dmg
+**/dist/**/*.AppImage
+
+# Minified build artifacts (if any)
+*.min.js
+*.min.css
